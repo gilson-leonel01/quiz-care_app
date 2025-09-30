@@ -1,0 +1,71 @@
+body {
+    align-items: center;
+    background: linear-gradient(145deg, #fce4ec, #f8bbd0);
+    display: flex;
+    font-family: 'Segoe UI', sans-serif;
+    justify-content: center;
+    min-height: 100vh;
+}
+
+.result-card {
+    animation: fadeIn 0.8s ease;
+    background-color: white;
+    border-radius: 24px;
+    box-shadow: 0 8px 32px rgba(0,0,0,0.2);
+    max-width: 500px;
+    padding: 40px;
+    text-align: center;
+    width: 90%;
+}
+
+.result-title {
+    color: #d63384;
+    font-size: 30px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.score-circle {
+    align-items: center;
+    background: #f8bbd0;
+    border-radius: 50%;
+    color: white;
+    display: flex;
+    font-size: 36px;
+    font-weight: bold;
+    height: 150px;
+    justify-content: center;
+    margin: 0 auto 20px auto;
+    width: 150px;
+}
+
+.feedback {
+    color: #333;
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+.btn-finish {
+    background-color: #d63384;
+    border: none;
+    border-radius: 25px;
+    color: white;
+    font-size: 16px;
+    padding: 12px 30px;
+    transition: all 0.3s ease;
+}
+
+.btn-finish:hover {
+    background-color: #c2185b;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

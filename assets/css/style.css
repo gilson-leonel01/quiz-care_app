@@ -1,0 +1,146 @@
+body {
+    align-items: center;
+    background-color: #fff;
+    display: flex;
+    font-family: 'Segoe UI', sans-serif;
+    height: 100vh;
+    justify-content: center;
+    margin: 0;
+    padding: 0;
+}
+
+.modal-content {
+    animation: scaleUp 0.4s ease;
+    background-color: #fff;
+    border: 2px solid #f8bbd0;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+  
+.modal-header {
+    background-color: #d63384;
+    border-bottom: none;
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+    color: #fff;
+}
+  
+.modal-title {
+    font-size: 20px;
+    font-weight: bold;
+}
+  
+.modal-body {
+    color: #333;    
+    font-size: 17px;
+}
+  
+.modal-footer .btn {
+    border-radius: 20px;
+    font-weight: 500;
+    padding: 8px 20px;
+}
+  
+.modal-footer .btn-primary {
+    background-color: #d63384;
+    border: none;
+}
+  
+.modal-footer .btn-primary:hover {
+    background-color: #c2185b;
+}
+    
+.quiz-card {
+    animation: fadeIn 1s ease-in-out;
+    background-color: #ffffff;
+    border: 2px solid #f8bbd0;
+    border-radius: 20px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.05);
+    max-width: 600px;
+    padding: 30px;
+    width: 90%;
+}
+  
+.question-title {
+    color: #d63384;
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+  
+.option {
+    background-color: #fce4ec;
+    border: 2px solid transparent;
+    border-radius: 15px;
+    cursor: pointer;
+    margin: 10px 0;
+    padding: 15px;
+    transition: all 0.3s;
+}
+  
+.option:hover {
+    background-color: #f8bbd0;
+}
+  
+.option.selected {
+    background-color: #d63384;
+    border-color: #d63384;
+    color: white;
+}
+  
+.buttons {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 25px;
+}
+  
+.btn-back, .btn-next {
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+    font-size: 16px;
+    padding: 10px 20px;
+    transition: 0.3s ease;
+}
+  
+.btn-back {
+    background-color: #0d6efd;
+    color: white;
+}
+  
+.btn-next {
+    background-color: #d63384;
+    color: white;
+}
+  
+.btn-back:hover, .btn-next:hover {
+    opacity: 0.8;
+}
+
+.thumbnail {
+    border-radius: 2rem;
+    height: 24rem;
+    width: 32rem;
+}
+  
+@keyframes fadeIn {
+    from { 
+        opacity: 0; 
+        transform: translateY(20px); 
+    }
+    to { 
+        opacity: 1; 
+        transform: translateY(0); 
+    }
+}
+
+@keyframes scaleUp {
+    from {
+        opacity: 0;
+        transform: scale(0.8);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
